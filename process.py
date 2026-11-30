@@ -5,7 +5,7 @@ import seaborn as sns
 
 # Load dataset
 data = pd.read_csv("student-mat.csv", sep=";")
-
+ 
 # 1. Dataset dimensions
 print("Dataset Shape:", data.shape)
 
