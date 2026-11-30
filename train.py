@@ -7,7 +7,7 @@ import seaborn as sns
 data = pd.read_csv("student-mat.csv", sep=";")
 
 # 1. Dataset dimensions
-print("Dataset Shape:", data.shape)
+print("Dataset Shape:", data.shape) 
 
 # 2. Column names
 print("\nColumns:")
